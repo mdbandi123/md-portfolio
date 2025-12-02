@@ -1,0 +1,67 @@
+---
+import Layout from "../layouts/index.astro";
+import "../styles/global.css";
+import SbcApp from "../assets/images/sbc-app.jpg";
+import CocolifeApp from "../assets/images/cocolife-app.jpg";
+---
+
+<Layout title="About">
+  <div class="flex flex-col flex-1 gap-10 pb-15 md:gap-12 lg:gap-15">
+    <div class="pt-10 md:pt-20 lg:pt-25">
+      <h1 class="font-semibold text-primary md:text-2xl">About Me</h1>
+    </div>
+    <p class="font-light md:text-lg">
+      Hey there! I'm a software engineer who’s been fortunate to work on some
+      pretty exciting apps that get a lot of use, thanks to the backing of some
+      amazing companies. While my official title is typically "front-end
+      developer," I've spent most of my time building with React and React
+      Native, ensuring the user experience is seamless. That said, even though I
+      focus on the frontend, I’ve also dabbled in the backend—just enough to
+      understand how everything clicks together.
+    </p>
+    <div class="flex flex-col gap-5">
+      <p class="font-light md:text-lg">
+        I previously worked at Security Bank on their retail banking app
+        (available on <a
+          class="text-secondary"
+          href="https://play.google.com/store/apps/details?id=com.securitybank.bbx&pcampaignid=web_share"
+          >Android</a
+        >, <a
+          class="text-secondary"
+          href="https://apps.apple.com/us/app/security-bank-app/id6476122865"
+          >iOS</a
+        >, and as a good ol' <a
+          class="text-secondary"
+          href="https://retail.securitybank.com">Web App</a
+        >), contributing to nearly every aspect of the app from start to finish.
+        I worked on everything from performance optimizations and new feature
+        development to some exciting R&D projects. It was a great experience
+        collaborating with a team to ensure the app was smooth, reliable, and
+        aligned with what users really needed.
+      </p>
+      <div class="flex flex-col items-center gap-1">
+        <img src={SbcApp.src} class="lg:h-[70%] lg:w-[70%]" />
+        <p class="text-xs italic text-center md:text-sm">
+          Promotional image for the Security Bank App.
+        </p>
+      </div>
+    </div>
+    <div class="flex flex-col gap-5">
+      <p class="font-light md:text-lg">
+        Right now, I’m a React Developer at Questronix Corporation, working on
+        an insurance services platform. My focus here is on maintaining and
+        building out new features for both the admin web portal and
+        cross-platform client apps. Recently, I’ve been primarily focused on
+        aligning all the frontend platforms, making sure everything works
+        seamlessly together.
+      </p>
+      <div class="flex flex-col items-center gap-1">
+        <img src={CocolifeApp.src} class="lg:h-[70%] lg:w-[70%]" />
+        <p class="text-xs italic text-center md:text-sm">
+          Promotional image for the My Cocolife App (I am currently working on
+          this project).
+        </p>
+      </div>
+    </div>
+  </div>
+</Layout>
