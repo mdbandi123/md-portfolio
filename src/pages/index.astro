@@ -1,8 +1,38 @@
 ---
-import Header from "../layouts/Header.astro";
+import { Greetings } from "../components/Greetings";
+import Layout from "../layouts/index.astro";
 import "../styles/global.css";
+import ConnectionImage from "../assets/images/connection.png";
+import Programmer from "../assets/images/programmer.png";
 ---
 
-<Header title="MD Sumang">
-  <div></div>
-</Header>
+<Layout title="MD's Portfolio Site">
+  <div class="flex flex-col gap-10">
+    <div class="pt-10">
+      <Greetings client:load className="text-2xl text-primary italic" />
+      <p class="text-xl">
+        I’m <span class="text-2xl text-primary font-semibold">MD Sumang</span>,
+        making frontend systems click and run like clockwork—tools, libraries,
+        and frameworks included.
+      </p>
+    </div>
+    <div>
+      <p class="font-light">
+        I’m a software engineer with experience building frontend and
+        cross-platform applications. I’ve worked at <a
+          class="text-secondary"
+          href="https://www.securitybank.com/">Security Bank Corporation</a
+        >, contributing to mobile features, developer tooling, and shared
+        libraries. Currently working at <a
+          class="text-secondary"
+          href="https://www.questronix.com.ph/">Questronix Corporation</a
+        >, focusing on creating frontend systems and frameworks that turn
+        product ideas into reality.
+      </p>
+    </div>
+    <div class="flex flex-col items-center">
+      <img src={Programmer.src} class="h-50 w-50" />
+      <p class="text-xs italic">Found this online — could be me, maybe.</p>
+    </div>
+  </div>
+</Layout>
