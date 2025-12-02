@@ -1,1 +1,22 @@
 @import "tailwindcss";
+@import "./fonts.css";
+
+:root {
+  --bg-color: #f6f6f6;
+  --text-color: #0f131c;
+  --primary-color: #50723c;
+  --secondary-color: #6a66a3;
+  --tertiary-color: #797a9e;
+}
+body {
+  background-color: var(--bg-color);
+}
+
+@theme {
+  --color-primary: var(--primary-color);
+  --color-secondary: var(--secondary-color);
+  --color-tertiary: var(--tertiary-color);
+  --color-bg: var(--bg-color);
+  --default-font-family: Raleway, sans-serif;
+  --default-text-color: var(--color-text);
+}
